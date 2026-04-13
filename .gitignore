@@ -1,0 +1,21 @@
+# Data files
+Data/
+*.csv
+*.log
+
+# Model files
+*.keras
+*.h5
+*.pkl
+*.pth
+
+# IDE
+.idea/
+*.iml
+__pycache__/
+*.pyc
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
